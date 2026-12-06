@@ -1,5 +1,4 @@
-// @ts-expect-error Next.js processes global CSS imports at build time.
-import "@/app/ui/global.css";
+import "./ui/global.css";
 import { inter } from "@/app/ui/fonts";
 export default function RootLayout({
   children,
