@@ -12,6 +12,7 @@ const formSchema = z.object({
   date: z.string(),
 });
 const CreateInvoice = formSchema.omit({ id: true, date: true });
+
 export async function createInvoice(formData: FormData) {
   const { customerId, amount, status } = CreateInvoice.parse({
     customerId: formData.get("customerId"), // here names at the attribute are used to get the data
